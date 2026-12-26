@@ -16,6 +16,6 @@ Windows may say it protected your PC, because the game is not signed by a compan
 
 You need Windows 10 or 11 and a DirectX 12 graphics card. This is a test build. Controls are also in `How to play.md` inside the ZIP.
 
-The [LIRIK Games launcher](https://github.com/datguylirik-sys/lirik-games) installs it for you and keeps it up to date.
+The [MALUL launcher](https://github.com/datguylirik-sys/lirik-games) installs it for you and keeps it up to date.
 
 Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc.
